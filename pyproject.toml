@@ -1,0 +1,15 @@
+[project]
+name = "eaifr-workshop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "obspy>=1.5.1",
+    "pandas>=3.1.1",
+    "phasenet>=0.2.5",
+    "pyyaml>=6.0.3",
+    "scipy>=1.18.1",
+    "seisbench>=0.12.7",
+]

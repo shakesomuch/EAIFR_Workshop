@@ -1,0 +1,84 @@
+# Ridgecrest candidate discovery. Final event, station, and waveform selections
+# are written only after Step 3 FDSN download and QC have passed.
+provider:
+  name: SCEDC
+  base_url: https://service.scedc.caltech.edu
+discovery:
+  starttime: "2019-07-05T00:00:00Z"
+  endtime: "2019-07-08T00:00:00Z"
+  minlatitude: 35.4
+  maxlatitude: 36.1
+  minlongitude: -118.1
+  maxlongitude: -117.1
+  minmagnitude: 3.0
+  maxmagnitude: 4.2
+selection:
+  # This event was selected from data/manifests/event_candidates.json and has
+  # 97 SCEDC analyst picks, including first-motion polarities. It remains
+  # provisional until waveform and geometry QC pass.
+  primary_event_id: "38469415"
+  primary_event_resource_id: "quakeml:service.scedc.caltech.edu/fdsnws/event/1/query?eventid=38469415"
+  origin_time: "2019-07-06T23:56:34.560000Z"
+  latitude: 35.8223333
+  longitude: -117.661
+  depth_m: 6320.0
+  magnitude: 3.48
+  station_search:
+    network: CI
+    channel: HH?
+    maxradius_deg: 1.5
+    target_station_count: 12
+    # Excluded by the Step 3 raw-coverage check; retain the reason in the QC
+    # report and replace them from the already discovered response inventory.
+    excluded_stations: ["CI.WBM", "CI.DAW"]
+  event_window:
+    starttime: "2019-07-06T23:55:30Z"
+    endtime: "2019-07-06T23:59:30Z"
+  continuous_window:
+    starttime: "2019-07-06T23:52:00Z"
+    endtime: "2019-07-07T00:02:00Z"
+  # Detection needs aligned continuous traces, not the entire location array.
+  # Use the first six azimuthally distributed, response-checked stations.
+  continuous_station_count: 6
+  frozen_dataset_manifest: data/manifests/frozen_dataset.json
+  selected_seed_ids:
+    - CI.SRT..HHE
+    - CI.SRT..HHN
+    - CI.SRT..HHZ
+    - CI.JRC2..HHE
+    - CI.JRC2..HHN
+    - CI.JRC2..HHZ
+    - CI.MPM..HHE
+    - CI.MPM..HHN
+    - CI.MPM..HHZ
+    - CI.SLA..HHE
+    - CI.SLA..HHN
+    - CI.SLA..HHZ
+    - CI.WMF..HHE
+    - CI.WMF..HHN
+    - CI.WMF..HHZ
+    - CI.CCC..HHE
+    - CI.CCC..HHN
+    - CI.CCC..HHZ
+    - CI.WBS..HHE
+    - CI.WBS..HHN
+    - CI.WBS..HHZ
+    - CI.WOR..HHE
+    - CI.WOR..HHN
+    - CI.WOR..HHZ
+    - CI.SPG2..HHE
+    - CI.SPG2..HHN
+    - CI.SPG2..HHZ
+    - CI.GRA..HHE
+    - CI.GRA..HHN
+    - CI.GRA..HHZ
+    - CI.HAR..HHE
+    - CI.HAR..HHN
+    - CI.HAR..HHZ
+    - CI.DSC..HHE
+    - CI.DSC..HHN
+    - CI.DSC..HHZ
+  qc_signoff:
+    automatic_gate: passed
+    visual_review: passed
+    reviewed_utc: "2026-11-06T12:59:00Z"
