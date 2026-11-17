@@ -1,0 +1,14 @@
+# Ridgecrest teaching model: SCSN Hadley--Kanamori (HK) 1-D model.
+# Hutton, Woessner & Hauksson (2010), Table 5; Vp/Vs = 1.73.
+# A 2-D (distance/depth) velocity grid is sufficient for a horizontally
+# invariant 1-D model.  Nodes are spaced at 1 km.
+CONTROL 1 20190706
+TRANS SIMPLE 35.822333 -117.661000 0.0
+VGOUT results/day2/nonlinloc/model/ridgecrest
+VGTYPE P
+VGTYPE S
+VGGRID 2 301 62 0.0 0.0 -2.0 1.0 1.0 1.0 SLOW_LEN
+LAYER 0.0  5.5 0.0 3.1792 0.0 2.60 0.0
+LAYER 5.5  6.3 0.0 3.6416 0.0 2.70 0.0
+LAYER 16.0 6.7 0.0 3.8728 0.0 2.80 0.0
+LAYER 32.0 7.8 0.0 4.5087 0.0 3.00 0.0

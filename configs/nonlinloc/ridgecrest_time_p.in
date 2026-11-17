@@ -1,0 +1,7 @@
+# P travel-time grids for every GTSRCE line written by 07_nonlinloc.ipynb.
+CONTROL 1 20190706
+TRANS SIMPLE 35.822333 -117.661000 0.0
+GTFILES results/day2/nonlinloc/model/ridgecrest results/day2/nonlinloc/time/ridgecrest P
+GTMODE GRID2D ANGLES_NO
+INCLUDE results/day2/nonlinloc/obs/stations.in
+GT_PLFD 1.0e-3 0
