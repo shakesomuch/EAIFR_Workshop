@@ -11,5 +11,8 @@ wheels/
 
 # Folders
 Presentations/
-data/
+data/*
+!data/prepared/
+data/prepared/*
+!data/prepared/ridgecrest_step3_offline_event.mseed
 results/
