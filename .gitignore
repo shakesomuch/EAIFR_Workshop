@@ -15,4 +15,6 @@ data/*
 !data/prepared/
 data/prepared/*
 !data/prepared/ridgecrest_step3_offline_event.mseed
+!data/prepared/ridgecrest_step3_event.xml
+!data/prepared/ridgecrest_step3_inventory.xml
 results/
