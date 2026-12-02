@@ -17,4 +17,14 @@ data/prepared/*
 !data/prepared/ridgecrest_step3_offline_event.mseed
 !data/prepared/ridgecrest_step3_event.xml
 !data/prepared/ridgecrest_step3_inventory.xml
+!data/imgs/
+data/reference/*
+!data/reference/
+!data/reference/ridgecrest_reference_event.xml
 results/
+data/raw/*
+!data/raw/
+!data/raw/ridgecrest_primary_event_raw.mseed
+!data/raw/ridgecrest_primary_event.xml
+!data/raw/ridgecrest_station_inventory.xml
+
