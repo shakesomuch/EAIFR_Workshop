@@ -27,4 +27,4 @@ data/raw/*
 !data/raw/ridgecrest_primary_event_raw.mseed
 !data/raw/ridgecrest_primary_event.xml
 !data/raw/ridgecrest_station_inventory.xml
-
+!data/prepared/seisbench
